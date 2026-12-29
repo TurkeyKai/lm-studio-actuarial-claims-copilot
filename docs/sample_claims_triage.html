@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LM Studio Actuarial Claims Triage &amp; Underwriting Copilot</title>
+<style>
+body{margin:0;padding:28px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+background:linear-gradient(155deg,#fdfaf5 0%,#fff4e6 55%,#fae8d0 100%);color:#3d2b1f}
+.wrap{max-width:1040px;margin:0 auto}.card{background:#fffcf8;border:1px solid #efd8c2;border-radius:16px;
+padding:20px 22px;margin-bottom:18px;box-shadow:0 8px 24px rgba(124,45,18,.06)}
+h1{margin:0 0 6px;color:#7c2d12;font-size:26px}.sub{color:#785a46;font-size:14px;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px}
+.kpi{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px 14px}
+.kpi .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#9a3412}
+.kpi .val{font-size:21px;font-weight:700;color:#431407;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #f2e1d0;vertical-align:top}
+th{color:#9a3412;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+</style></head><body><div class="wrap">
+<div class="card">
+  <h1>LM Studio Actuarial Claims Triage &amp; SIU Copilot</h1>
+  <p class="sub">Zero-dependency P&amp;C FNOL Reserve Estimator, SIU Fraud Scoring &amp; Local LM Studio Adjuster Memos · <b>lm-studio-actuarial-claims-copilot</b></p>
+  <div class="kpis">
+    <div class="kpi"><div class="lbl">Claims Triaged</div><div class="val">6</div></div>
+    <div class="kpi"><div class="lbl">Total Case Reserves</div><div class="val">$377,298</div></div>
+    <div class="kpi"><div class="lbl">SIU Fraud Referrals</div><div class="val">2</div></div>
+    <div class="kpi"><div class="lbl">Fast-Track Auto-Eligible</div><div class="val">1</div></div>
+    <div class="kpi"><div class="lbl">LM Studio Live Memos</div><div class="val">0 / 6</div></div>
+  </div>
+</div>
+<div class="card"><svg viewBox="0 0 860 274" style="width:100%;height:auto;display:block;background:#fffdf9;border:1px solid #f0dfd0;border-radius:12px;"><text x="12" y="22" font-size="13" font-weight="700" fill="#7c2d12">SIU Fraud Risk Score (0–100) &amp; Actuarial Case Reserve Triage</text><text x="12" y="54" font-size="12" font-weight="700" fill="#431407">CLM-1002</text><rect x="104" y="40" width="520.0" height="20" rx="6" fill="#b91c1c" opacity="0.88"/><text x="632.0" y="54" font-size="11" fill="#7c2d12">SIU 100/100 · Reserve $99,000 · SIU_REFERRAL</text><text x="12" y="90" font-size="12" font-weight="700" fill="#431407">CLM-1005</text><rect x="104" y="76" width="462.8" height="20" rx="6" fill="#b91c1c" opacity="0.88"/><text x="574.8" y="90" font-size="11" fill="#7c2d12">SIU 89/100 · Reserve $149,000 · SIU_REFERRAL</text><text x="12" y="126" font-size="12" font-weight="700" fill="#431407">CLM-1003</text><rect x="104" y="112" width="26.0" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="138.0" y="126" font-size="11" fill="#7c2d12">SIU 5/100 · Reserve $72,050 · COMPLEX_LARGE_LOSS</text><text x="12" y="162" font-size="12" font-weight="700" fill="#431407">CLM-1004</text><rect x="104" y="148" width="26.0" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="138.0" y="162" font-size="11" fill="#7c2d12">SIU 5/100 · Reserve $48,750 · COMPLEX_LARGE_LOSS</text><text x="12" y="198" font-size="12" font-weight="700" fill="#431407">CLM-1006</text><rect x="104" y="184" width="26.0" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="138.0" y="198" font-size="11" fill="#7c2d12">SIU 5/100 · Reserve $7,107 · STANDARD_ADJUSTER</text><text x="12" y="234" font-size="12" font-weight="700" fill="#431407">CLM-1001</text><rect x="104" y="220" width="26.0" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="138.0" y="234" font-size="11" fill="#7c2d12">SIU 5/100 · Reserve $1,390 · FAST_TRACK</text></svg></div>
+<div class="card">
+  <h2 style="margin:0 0 10px;font-size:16px;color:#7c2d12">Prioritized Claims Triage Queue &amp; Copilot Adjuster Notes</h2>
+  <table><thead><tr><th>Claim</th><th>Claimed / Limit</th><th>Case Reserve</th><th>SIU Score</th><th>Routing Tier</th><th>Copilot Memo</th></tr></thead>
+  <tbody><tr><td><b>CLM-1002</b><br><span style='font-size:11px;color:#8b6b58'>Auto</span></td><td>$92,000<br><span style='font-size:11px;color:#8b6b58'>Limit $100,000</span></td><td><b>$99,000</b></td><td>100/100</td><td><span style='padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#fee2e2;color:#991b1b'>SIU_REFERRAL</span></td><td style='font-size:12px;line-height:1.45'>[SIU_REFERRAL] Reserve $99,000 (SIU=100/100). Flags: Early loss (14d after inception), High claim frequency (3 prior in 3y), Claimed amount near policy limit (&gt;=85%), Large claim (&gt;= $10k) with no police/official report, Bodily injury reported shortly after policy bind.</td></tr>
+<tr><td><b>CLM-1005</b><br><span style='font-size:11px;color:#8b6b58'>Property</span></td><td>$138,000<br><span style='font-size:11px;color:#8b6b58'>Limit $150,000</span></td><td><b>$149,000</b></td><td>89/100</td><td><span style='padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#fee2e2;color:#991b1b'>SIU_REFERRAL</span></td><td style='font-size:12px;line-height:1.45'>[SIU_REFERRAL] Reserve $149,000 (SIU=89/100). Flags: Early loss (22d after inception), 2 prior claims in 3y, Claimed amount near policy limit (&gt;=85%), Large claim (&gt;= $10k) with no police/official report.</td></tr>
+<tr><td><b>CLM-1003</b><br><span style='font-size:11px;color:#8b6b58'>Property</span></td><td>$68,000<br><span style='font-size:11px;color:#8b6b58'>Limit $250,000</span></td><td><b>$72,050</b></td><td>5/100</td><td><span style='padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#fef3c7;color:#92400e'>COMPLEX_LARGE_LOSS</span></td><td style='font-size:12px;line-height:1.45'>[COMPLEX_LARGE_LOSS] Reserve $72,050 (SIU=5/100). Flags: Clean FNOL — eligible for automated workflow.</td></tr>
+<tr><td><b>CLM-1004</b><br><span style='font-size:11px;color:#8b6b58'>Commercial</span></td><td>$44,000<br><span style='font-size:11px;color:#8b6b58'>Limit $500,000</span></td><td><b>$48,750</b></td><td>5/100</td><td><span style='padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#fef3c7;color:#92400e'>COMPLEX_LARGE_LOSS</span></td><td style='font-size:12px;line-height:1.45'>[COMPLEX_LARGE_LOSS] Reserve $48,750 (SIU=5/100). Flags: Clean FNOL — eligible for automated workflow.</td></tr>
+<tr><td><b>CLM-1006</b><br><span style='font-size:11px;color:#8b6b58'>Auto</span></td><td>$7,400<br><span style='font-size:11px;color:#8b6b58'>Limit $50,000</span></td><td><b>$7,107</b></td><td>5/100</td><td><span style='padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#ffedd5;color:#9a3412'>STANDARD_ADJUSTER</span></td><td style='font-size:12px;line-height:1.45'>[STANDARD_ADJUSTER] Reserve $7,107 (SIU=5/100). Flags: Clean FNOL — eligible for automated workflow.</td></tr>
+<tr><td><b>CLM-1001</b><br><span style='font-size:11px;color:#8b6b58'>Auto</span></td><td>$1,850<br><span style='font-size:11px;color:#8b6b58'>Limit $50,000</span></td><td><b>$1,390</b></td><td>5/100</td><td><span style='padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#dcfce7;color:#166534'>FAST_TRACK</span></td><td style='font-size:12px;line-height:1.45'>[FAST_TRACK] Reserve $1,390 (SIU=5/100). Flags: Clean FNOL — eligible for automated workflow.</td></tr></tbody></table>
+</div></div></body></html>

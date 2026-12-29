@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lm-studio-actuarial-claims-copilot"
+version = "0.1.0"
+description = "Zero-dependency local LM Studio actuarial claims triage, SIU fraud scoring, case-reserve estimator & underwriting copilot with warm SVG HTML dashboards."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng (TurkeyKai)"}]
+dependencies = []
+
+[project.scripts]
+claims-copilot = "claims_copilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
